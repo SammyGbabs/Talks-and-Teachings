@@ -11,6 +11,7 @@ Folders are organized by talk, not by venue. If a talk was given at more than on
 | Year | Talk | Venues | Materials |
 |---|---|---|---|
 | 2026 | Do Earthworms Make Sounds? Decoding the Vibrations of Soil Life with Python | PyCon Tanzania 2026 (online) | [slides, code](2026-pycon-tanzania-soil-sounds/) |
+| 2026 | Listening to the Soil: What Can Bioacoustics and Deep Learning Tell Us About Underground Life? | APAC AI for Science DevFest 2026 (online) | [slides](2026-GDG-AI-for-Science-DevFest/) |
 
 ## About me
 
